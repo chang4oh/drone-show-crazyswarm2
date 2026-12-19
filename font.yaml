@@ -1,0 +1,1182 @@
+font_meta:
+  name: Aerial Three Row
+  version: 1
+  purpose: Three-height drone light formations
+  rows: 3
+  row_coordinates:
+  - 0
+  - 1
+  - 2
+  coordinate_order:
+  - horizontal_column
+  - vertical_row
+  row_direction: up
+  glyph_count: 95
+  lowercase_policy: explicit_glyphs_only
+  note: Original three-row designs. Some glyphs are stylized; validate readability
+    with your audience.
+glyphs:
+  '0':
+    width: 3
+    drone_count: 4
+    points:
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 2
+      - 1
+    - - 1
+      - 0
+  '1':
+    width: 1
+    drone_count: 3
+    points:
+    - - 0
+      - 2
+    - - 0
+      - 1
+    - - 0
+      - 0
+  '2':
+    width: 3
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 1
+      - 1
+    - - 1
+      - 0
+    - - 2
+      - 0
+  '3':
+    width: 2
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  '4':
+    width: 2
+    drone_count: 4
+    points:
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 1
+      - 0
+  '5':
+    width: 2
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+  '6':
+    width: 2
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  '7':
+    width: 2
+    drone_count: 4
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 1
+      - 1
+    - - 1
+      - 0
+  '8':
+    width: 2
+    drone_count: 6
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  '9':
+    width: 2
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 1
+      - 0
+  A:
+    width: 3
+    drone_count: 6
+    points:
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 2
+      - 1
+    - - 0
+      - 0
+    - - 2
+      - 0
+  B:
+    width: 2
+    drone_count: 6
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  C:
+    width: 2
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  D:
+    width: 3
+    drone_count: 6
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 2
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  E:
+    width: 2
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  F:
+    width: 3
+    drone_count: 6
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 2
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+  G:
+    width: 3
+    drone_count: 6
+    points:
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 2
+      - 1
+    - - 1
+      - 0
+    - - 2
+      - 0
+  H:
+    width: 3
+    drone_count: 7
+    points:
+    - - 0
+      - 2
+    - - 2
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 2
+      - 1
+    - - 0
+      - 0
+    - - 2
+      - 0
+  I:
+    width: 1
+    drone_count: 3
+    points:
+    - - 0
+      - 2
+    - - 0
+      - 1
+    - - 0
+      - 0
+  J:
+    width: 2
+    drone_count: 4
+    points:
+    - - 1
+      - 2
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  K:
+    width: 3
+    drone_count: 6
+    points:
+    - - 0
+      - 2
+    - - 2
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 2
+      - 0
+  L:
+    width: 2
+    drone_count: 4
+    points:
+    - - 0
+      - 2
+    - - 0
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  M:
+    width: 3
+    drone_count: 7
+    points:
+    - - 0
+      - 2
+    - - 2
+      - 2
+    - - 0
+      - 1
+    - - 2
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+    - - 2
+      - 0
+  N:
+    width: 2
+    drone_count: 6
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  O:
+    width: 3
+    drone_count: 4
+    points:
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 2
+      - 1
+    - - 1
+      - 0
+  P:
+    width: 2
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+  Q:
+    width: 3
+    drone_count: 5
+    points:
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 2
+      - 1
+    - - 1
+      - 0
+    - - 2
+      - 0
+  R:
+    width: 3
+    drone_count: 6
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 2
+      - 0
+  S:
+    width: 3
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 1
+      - 1
+    - - 1
+      - 0
+    - - 2
+      - 0
+  T:
+    width: 3
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 2
+      - 2
+    - - 1
+      - 1
+    - - 1
+      - 0
+  U:
+    width: 3
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 2
+      - 2
+    - - 0
+      - 1
+    - - 2
+      - 1
+    - - 1
+      - 0
+  V:
+    width: 2
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 1
+      - 0
+  W:
+    width: 3
+    drone_count: 6
+    points:
+    - - 0
+      - 2
+    - - 2
+      - 2
+    - - 1
+      - 1
+    - - 2
+      - 1
+    - - 1
+      - 0
+    - - 2
+      - 0
+  X:
+    width: 3
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 2
+      - 2
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 2
+      - 0
+  Y:
+    width: 3
+    drone_count: 4
+    points:
+    - - 0
+      - 2
+    - - 2
+      - 2
+    - - 1
+      - 1
+    - - 1
+      - 0
+  Z:
+    width: 3
+    drone_count: 5
+    points:
+    - - 1
+      - 2
+    - - 2
+      - 2
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  '!':
+    width: 1
+    drone_count: 3
+    points:
+    - - 0
+      - 2
+    - - 0
+      - 1
+    - - 0
+      - 0
+  '"':
+    width: 2
+    drone_count: 2
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+  '#':
+    width: 3
+    drone_count: 6
+    points:
+    - - 1
+      - 2
+    - - 2
+      - 2
+    - - 0
+      - 1
+    - - 2
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  $:
+    width: 3
+    drone_count: 7
+    points:
+    - - 1
+      - 2
+    - - 2
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 2
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  '%':
+    width: 3
+    drone_count: 5
+    points:
+    - - 2
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 2
+      - 1
+    - - 0
+      - 0
+  '&':
+    width: 3
+    drone_count: 6
+    points:
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 2
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+    - - 2
+      - 0
+  '''':
+    width: 1
+    drone_count: 1
+    points:
+    - - 0
+      - 2
+  (:
+    width: 2
+    drone_count: 3
+    points:
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 0
+  ):
+    width: 2
+    drone_count: 3
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 1
+    - - 0
+      - 0
+  '*':
+    width: 1
+    drone_count: 1
+    points:
+    - - 0
+      - 2
+  +:
+    width: 3
+    drone_count: 5
+    points:
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 2
+      - 1
+    - - 1
+      - 0
+  ',':
+    width: 1
+    drone_count: 1
+    points:
+    - - 0
+      - 0
+  '-':
+    width: 2
+    drone_count: 2
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+  .:
+    width: 1
+    drone_count: 1
+    points:
+    - - 0
+      - 0
+  /:
+    width: 3
+    drone_count: 3
+    points:
+    - - 2
+      - 2
+    - - 1
+      - 1
+    - - 0
+      - 0
+  ':':
+    width: 1
+    drone_count: 2
+    points:
+    - - 0
+      - 1
+    - - 0
+      - 0
+  ;:
+    width: 1
+    drone_count: 2
+    points:
+    - - 0
+      - 1
+    - - 0
+      - 0
+  <:
+    width: 2
+    drone_count: 3
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 1
+      - 0
+  '=':
+    width: 2
+    drone_count: 4
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 0
+      - 0
+    - - 1
+      - 0
+  '>':
+    width: 2
+    drone_count: 3
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+  '?':
+    width: 2
+    drone_count: 4
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 1
+      - 1
+    - - 0
+      - 0
+  '@':
+    width: 3
+    drone_count: 5
+    points:
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 2
+      - 1
+    - - 1
+      - 0
+    - - 2
+      - 0
+  '[':
+    width: 2
+    drone_count: 3
+    points:
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 0
+  \:
+    width: 3
+    drone_count: 3
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 1
+    - - 2
+      - 0
+  ']':
+    width: 2
+    drone_count: 3
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 1
+    - - 0
+      - 0
+  ^:
+    width: 2
+    drone_count: 3
+    points:
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+  _:
+    width: 2
+    drone_count: 2
+    points:
+    - - 0
+      - 0
+    - - 1
+      - 0
+  '`':
+    width: 1
+    drone_count: 1
+    points:
+    - - 0
+      - 2
+  '{':
+    width: 2
+    drone_count: 3
+    points:
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 0
+  '|':
+    width: 1
+    drone_count: 3
+    points:
+    - - 0
+      - 2
+    - - 0
+      - 1
+    - - 0
+      - 0
+  '}':
+    width: 2
+    drone_count: 3
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 1
+    - - 0
+      - 0
+  '~':
+    width: 2
+    drone_count: 2
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+  ' ':
+    width: 2
+    drone_count: 0
+    points: []
+  a:
+    width: 3
+    drone_count: 5
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+    - - 2
+      - 0
+  b:
+    width: 2
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  c:
+    width: 2
+    drone_count: 4
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  d:
+    width: 2
+    drone_count: 5
+    points:
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  e:
+    width: 2
+    drone_count: 4
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  f:
+    width: 2
+    drone_count: 4
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 0
+      - 0
+  g:
+    width: 2
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  h:
+    width: 2
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  i:
+    width: 1
+    drone_count: 3
+    points:
+    - - 0
+      - 2
+    - - 0
+      - 1
+    - - 0
+      - 0
+  k:
+    width: 2
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  l:
+    width: 1
+    drone_count: 3
+    points:
+    - - 0
+      - 2
+    - - 0
+      - 1
+    - - 0
+      - 0
+  m:
+    width: 3
+    drone_count: 6
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 2
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+    - - 2
+      - 0
+  n:
+    width: 2
+    drone_count: 4
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  o:
+    width: 2
+    drone_count: 4
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  q:
+    width: 2
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 1
+      - 0
+  r:
+    width: 2
+    drone_count: 3
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+  s:
+    width: 2
+    drone_count: 4
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  t:
+    width: 3
+    drone_count: 5
+    points:
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 2
+      - 1
+    - - 1
+      - 0
+  u:
+    width: 2
+    drone_count: 4
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  v:
+    width: 2
+    drone_count: 3
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 1
+      - 0
+  w:
+    width: 3
+    drone_count: 5
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 2
+      - 1
+    - - 1
+      - 0
+    - - 2
+      - 0
+  x:
+    width: 2
+    drone_count: 4
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  y:
+    width: 2
+    drone_count: 3
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+  z:
+    width: 2
+    drone_count: 4
+    points:
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  j:
+    width: 2
+    drone_count: 4
+    points:
+    - - 1
+      - 2
+    - - 1
+      - 1
+    - - 0
+      - 0
+    - - 1
+      - 0
+  p:
+    width: 2
+    drone_count: 5
+    points:
+    - - 0
+      - 2
+    - - 1
+      - 2
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 0
+      - 0

@@ -1,0 +1,34 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local inbox, generated simulator files, and logs
+/data/
+/versions/
+/gazebo/generated/
+/gazebo/run-*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.log
+
+# Local IDE/tooling and archives
+.vscode/
+.idea/
+.DS_Store
+*.zip
+*.tar
+*.tar.gz
+/vercel/node_modules/
+/vercel/.vercel/

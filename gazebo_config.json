@@ -1,0 +1,8 @@
+{
+  "rotation_speed_scale": 0.6,
+  "rotation_ramp_s": 3.0,
+  "recovery_timeout_s": 8.0,
+  "recovery_resume_m": 0.15,
+  "hard_tracking_error_m": 0.75,
+  "marker_hz": 5.0
+}

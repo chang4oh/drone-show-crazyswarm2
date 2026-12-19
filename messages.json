@@ -1,0 +1,10 @@
+{
+  "recent_count": 3,
+  "timing": {
+    "cpm": 120,
+    "word_gap_ms": 500,
+    "message_gap_ms": 0,
+    "character_gap_ms": 100
+  },
+  "messages": []
+}

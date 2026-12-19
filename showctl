@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+# One entry point; always use this project's simulation transport environment.
+set -euo pipefail
+cd "$(dirname "$0")"
+command="${1:-help}"
+[[ $# -eq 0 ]] || shift
+case "$command" in
+  help) cat <<'HELP'
+./showctl sim [cpu|gpu]          Start simulation and chat server
+./showctl start|status          Start show / inspect state
+./showctl pause|resume|land     Playback/flight controls
+./showctl rotation on|off       Enable/hold rotation
+./showctl view 1|2|3            Audience / overhead / angled camera
+./showctl envelopes on|off      Next-launch envelope visibility
+./showctl targets on|off        Next-launch target visibility
+./showctl dark on|off           Next-launch dark room
+./showctl lab on|off            Next-launch lab walls
+./showctl leds bright|normal    Next-launch LED size
+./showctl message "TEXT"        Local message submission
+./showctl web [PORT]            Standalone online-chat backend
+./showctl test                  Offline Python tests
+./showctl abort                 Simulation abort descent
+HELP
+    ;;
+  sim) case "${1:-cpu}" in cpu) export SHOW_RENDERER=software;; gpu) export SHOW_RENDERER=gpu;; *) echo 'Use sim cpu or sim gpu'; exit 2;; esac; exec bash run-gazebo-only.sh ;;
+  web) exec python3 web_server.py --port "${1:-8080}" ;;
+  test) exec python3 -m unittest discover -s tests -v ;;
+  dark|lab|leds|envelopes|targets) exec python3 appearance.py "$command" "$@" ;;
+  view|start|status|pause|resume|land|rotation|message|abort)
+    set +u # ROS setup files may reference unset shell variables.
+    source scripts/gazebo_env.sh
+    case "$command" in
+      view) exec python3 gazebo/view.py "$@" ;;
+      envelopes|targets) exec python3 gazebo/visibility.py "$command" "$@" ;;
+      *) exec python3 control.py "$command" "$@" ;;
+    esac ;;
+  *) echo "Unknown command: $command. Run ./showctl help"; exit 2 ;;
+esac

@@ -1,0 +1,6 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import handler from './proxy.mjs';
+function response(){return {code:0,data:null,setHeader(){},status(code){this.code=code;return this},json(data){this.data=data;return this}}}
+test('flight commands are never proxied',async()=>{const r=response();await handler({query:{path:'abort'},method:'POST',headers:{}},r);assert.equal(r.code,404)});
+test('missing configuration is explicit',async()=>{delete process.env.LAB_API_URL;const r=response();await handler({query:{path:'status'},method:'GET',headers:{}},r);assert.equal(r.code,503)});
+test('cross-origin submission rejected',async()=>{const r=response();await handler({query:{path:'join'},method:'POST',headers:{origin:'https://evil.test',host:'show.test'}},r);assert.equal(r.code,403)});
+test('credentials stay server-side and requests reach lab',async()=>{process.env.LAB_API_URL='https://lab.test';process.env.LAB_API_TOKEN='secret';const original=global.fetch;try{global.fetch=async(url,opt)=>{assert.equal(url.href,'https://lab.test/api/messages');assert.equal(opt.headers['X-Lab-Token'],'secret');return {status:202,json:async()=>({id:4})}};const r=response();await handler({query:{path:'messages'},method:'POST',headers:{},body:{text:'Hi'}},r);assert.equal(r.code,202);assert.deepEqual(r.data,{id:4})}finally{global.fetch=original}});

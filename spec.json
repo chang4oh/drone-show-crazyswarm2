@@ -1,0 +1,36 @@
+{
+  "spacing": 0.8,
+  "baseline": 0.6,
+  "tilt_deg": 40,
+  "rotation_deg_s": 60,
+  "horizontal_m_s": 1.0,
+  "upward_m_s": 0.5,
+  "descent_m_s": 0.2,
+  "row_interval_s": 5.0,
+  "stop_height_m": 0.09,
+  "bounds": [
+    [
+      -1.5,
+      1.5
+    ],
+    [
+      -2.0,
+      1.5
+    ],
+    [
+      0.0,
+      2.5
+    ]
+  ],
+  "display_ceiling_m": 2.0,
+  "envelope_radii_m": [
+    0.3,
+    0.3,
+    0.6
+  ],
+  "pose_timeout_s": 0.5,
+  "tracking_tolerance_m": 0.25,
+  "tracking_grace_s": 0.3,
+  "show_envelopes": true,
+  "show_targets": true
+}
